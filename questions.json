@@ -1,0 +1,28 @@
+[
+ {
+    "questions": "what is the tallest mountain in the world",
+    "options": ["K2", "Mount everest", "Nanga Parbat", "Kilimanjaro"],
+    "answers": 2
+ },
+ {
+    "questions": "who created mona lisa",
+    "options": ["Leardnado Picasso", "Pablo Picasso", "Vincent Vangogh", "Michalengelo"], 
+    "answer": 1
+ },
+ {
+   "questions": "how many elements are in periodic table", 
+   "options":[ 120, 117, 118, 121],
+   "answers": 3
+ },   
+ {
+     "question": "how do plant produce energy?",
+    "options" : ["respirations", "absorbing water from soil" , "having fruit", "photosynthesis"],
+     "answer":4
+ },
+ 
+ {
+    "questions": "which cuntry has the most pyramids in the world",
+    "options": ["Sudan", "Yemen", "Egypt", "Mexico"],
+    "answer": 1
+}
+]
